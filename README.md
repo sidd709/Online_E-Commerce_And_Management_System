@@ -9,13 +9,13 @@ This is web based platform that enables customer to search product and manage sh
 4)Supplier
 ## User story
 |US1|
-As a customer i want to reg on system so that i can see & order anything.
+As a customer i want to reg on system so that i can see & order anything|
 |US2|
-As a admin i want to logged on system so that i can Manage system securely
+As a admin i want to logged on system so that i can Manage system securely|
 |US3|
-As a Management i want to low stock alerts so that i can restock it.
+As a Management i want to low stock alerts so that i can restock it|
 |US4|
-As a supplier i want to reg on system so that i can see & other anything.
+As a supplier i want to reg on system so that i can see & other anything|
 ## Acceptance Criteria:
 ## US-1: Customer Registration
 Given Customer on registration page
