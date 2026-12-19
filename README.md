@@ -18,21 +18,21 @@ As a Management i want to low stock alerts so that i can restock it|
 As a supplier i want to reg on system so that i can see & other anything|
 ## Acceptance Criteria:
 ## US-1: Customer Registration
-Given Customer on registration page
-When Valid Details are entered 
-Then The system should create a new customer account 
+**Given** Customer on registration page
+**When** Valid Details are entered 
+**Then** The system should create a new customer account 
 ## US-2: Admin Login
-Given The admin has registered account 
-When correct data is entered 
-Then The admin should be logged in successfully
+**Given** The admin has registered account 
+**When** correct data is entered 
+**Then** The admin should be logged in successfully
 ## US-3: Management
-Given Product has minimum stock
-When the system sends low stock alearts
-Then Products are restocks successfully
+**Given** Product has minimum stock
+**When** the system sends low stock alearts
+**Then** Products are restocks successfully
 ## US-4: Supplier
-Given The supplier open ordered page 
-When Address tracking is needed
-Then The system Tracks of customer
+**Given** The supplier open ordered page 
+**When** Address tracking is needed
+**Then** The system Tracks of customer
 ## Definition of Ready(DoR)
  -Description is clear 
  -Acceptance criteria are Defined.
